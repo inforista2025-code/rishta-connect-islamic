@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Button as MovingBorderButton } from "@/components/ui/moving-border";
+import { BorderBeam } from "@/components/ui/border-beam";
 import { MessageCircle, Users, ArrowRight } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { motion } from "motion/react";
@@ -112,14 +113,22 @@ export function HeroSection({ onScrollToHowToJoin }: HeroSectionProps) {
                 whileTap={{ scale: 0.97 }}
                 className="w-full sm:w-auto"
               >
-                <Button
-                  size="lg"
-                  onClick={() => navigate('/profiles')}
-                  className="w-full sm:w-auto h-12 rounded-full cursor-pointer"
+                <BorderBeam
+                  theme="dark"
+                  colorVariant="colorful"
+                  brightness={1.6}
+                  borderRadius={9999}
+                  className="w-full sm:w-auto"
                 >
-                  <Users className="w-5 h-5" />
-                  Browse Verified Profiles
-                </Button>
+                  <Button
+                    size="lg"
+                    onClick={() => navigate('/profiles')}
+                    className="w-full sm:w-auto h-12 rounded-full cursor-pointer"
+                  >
+                    <Users className="w-5 h-5" />
+                    Browse Verified Profiles
+                  </Button>
+                </BorderBeam>
               </motion.div>
             </motion.div>
 
