@@ -95,8 +95,14 @@ test("4. HeroSection uses MovingBorder Button for 'Join WhatsApp Community' with
   );
   assert.match(
     btnBlock,
-    /#22c55e|#16a34a|#25D366|green/i,
+    /#22c55e|#16a34a|#25D366|#4ade80|green/i,
     "MovingBorderButton must configure green color for the animated border"
+  );
+  assert.ok(
+    btnBlock.includes("bg-green-500") &&
+      btnBlock.includes("text-white") &&
+      btnBlock.includes("hover:bg-green-600"),
+    "Join WhatsApp Community button must preserve its original bg-green-500 text-white hover:bg-green-600 styling"
   );
 });
 

@@ -99,11 +99,11 @@ export function HeroSection({ onScrollToHowToJoin }: HeroSectionProps) {
                   borderRadius="1.75rem"
                   duration={3000}
                   onClick={handleWhatsAppClick}
-                  containerClassName="w-full sm:w-auto h-12 p-[2px] cursor-pointer"
-                  borderClassName="h-24 w-24 bg-[radial-gradient(#22c55e_40%,#16a34a_60%,transparent_75%)] opacity-90"
-                  className="bg-white hover:bg-green-50/90 text-green-700 border-green-200/80 px-6 sm:px-7 font-semibold text-base gap-2 shadow-sm transition-colors"
+                  containerClassName="w-full sm:w-auto h-12 p-[3px] bg-green-900/20 cursor-pointer shadow-button"
+                  borderClassName="h-24 w-24 bg-[radial-gradient(#4ade80_35%,#16a34a_65%,transparent_80%)] opacity-100"
+                  className="bg-green-500 hover:bg-green-600 text-white border-green-400/40 px-6 sm:px-8 font-semibold text-base gap-2 transition-colors"
                 >
-                  <MessageCircle className="w-5 h-5 text-[#25D366] shrink-0" />
+                  <MessageCircle className="w-5 h-5 shrink-0" />
                   <span>Join WhatsApp Community</span>
                 </MovingBorderButton>
               </motion.div>
