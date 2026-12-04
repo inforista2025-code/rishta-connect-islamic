@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { Button as MovingBorderButton } from "@/components/ui/moving-border";
 import { MessageCircle, Users, ArrowRight } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { motion } from "motion/react";
@@ -94,15 +95,17 @@ export function HeroSection({ onScrollToHowToJoin }: HeroSectionProps) {
                 whileTap={{ scale: 0.97 }}
                 className="w-full sm:w-auto"
               >
-                <Button
-                  variant="whatsapp"
-                  size="lg"
+                <MovingBorderButton
+                  borderRadius="1.75rem"
+                  duration={3000}
                   onClick={handleWhatsAppClick}
-                  className="w-full sm:w-auto h-12 rounded-full cursor-pointer"
+                  containerClassName="w-full sm:w-auto h-12 p-[2px] cursor-pointer"
+                  borderClassName="h-24 w-24 bg-[radial-gradient(#22c55e_40%,#16a34a_60%,transparent_75%)] opacity-90"
+                  className="bg-white hover:bg-green-50/90 text-green-700 border-green-200/80 px-6 sm:px-7 font-semibold text-base gap-2 shadow-sm transition-colors"
                 >
-                  <MessageCircle className="w-5 h-5" />
-                  Join WhatsApp Community
-                </Button>
+                  <MessageCircle className="w-5 h-5 text-[#25D366] shrink-0" />
+                  <span>Join WhatsApp Community</span>
+                </MovingBorderButton>
               </motion.div>
               <motion.div
                 whileHover={{ scale: 1.03 }}
