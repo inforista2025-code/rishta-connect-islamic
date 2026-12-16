@@ -21,13 +21,19 @@ test("1. index.html defines Google WebSite JSON-LD structured data for 'Rishta M
   assert.equal(data.url, "https://rishtamatrimony.vercel.app/");
 });
 
-test("2. index.html includes canonical URL and application-name meta tag", () => {
+test("2. index.html includes application-name and Index.tsx sets single homepage canonical URL", () => {
   const html = fs.readFileSync(INDEX_HTML_PATH, "utf-8");
+  const indexPage = fs.readFileSync(path.resolve("src/pages/Index.tsx"), "utf-8");
 
-  assert.match(
+  assert.doesNotMatch(
     html,
-    /<link\s+rel=["']canonical["']\s+href=["']https:\/\/rishtamatrimony\.vercel\.app\/["']\s*\/?>/,
-    "index.html must define canonical link to https://rishtamatrimony.vercel.app/"
+    /<link\s+rel=["']canonical["']/,
+    "index.html must not hardcode canonical so inner routes do not get duplicate canonical tags"
+  );
+  assert.match(
+    indexPage,
+    /https:\/\/rishtamatrimony\.vercel\.app\//,
+    "Index.tsx must define canonical link to https://rishtamatrimony.vercel.app/"
   );
   assert.match(
     html,
