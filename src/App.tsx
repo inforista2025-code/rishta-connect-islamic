@@ -25,6 +25,7 @@ import PremiumDashboard from "./pages/PremiumDashboard";
 import { MemberProtectedRoute } from "./components/MemberProtectedRoute";
 import { WhatsAppFloatingButton } from "./components/WhatsAppFloatingButton";
 import { ErrorBoundary } from "./components/ErrorBoundary";
+import SeoLandingPage from "./pages/SeoLandingPage";
 
 const queryClient = new QueryClient();
 
@@ -55,6 +56,18 @@ const App = () => (
                 <Route path="/member/login" element={<MemberLogin />} />
                 <Route path="/member/dashboard" element={<MemberProtectedRoute><MemberDashboard /></MemberProtectedRoute>} />
                 <Route path="/member/premium" element={<MemberProtectedRoute><PremiumDashboard /></MemberProtectedRoute>} />
+                <Route path="/muslim-brides" element={<SeoLandingPage slug="muslim-brides" />} />
+                <Route path="/muslim-grooms" element={<SeoLandingPage slug="muslim-grooms" />} />
+                <Route path="/muslim-matrimony-delhi" element={<SeoLandingPage slug="muslim-matrimony-delhi" />} />
+                <Route path="/muslim-matrimony-mumbai" element={<SeoLandingPage slug="muslim-matrimony-mumbai" />} />
+                <Route path="/muslim-matrimony-kolkata" element={<SeoLandingPage slug="muslim-matrimony-kolkata" />} />
+                <Route path="/muslim-matrimony-hyderabad" element={<SeoLandingPage slug="muslim-matrimony-hyderabad" />} />
+                <Route path="/muslim-matrimony-lucknow" element={<SeoLandingPage slug="muslim-matrimony-lucknow" />} />
+                <Route path="/muslim-matrimony-patna" element={<SeoLandingPage slug="muslim-matrimony-patna" />} />
+                <Route path="/muslim-matrimony-ranchi" element={<SeoLandingPage slug="muslim-matrimony-ranchi" />} />
+                <Route path="/muslim-matrimony-dhanbad" element={<SeoLandingPage slug="muslim-matrimony-dhanbad" />} />
+                <Route path="/muslim-matrimony-bangalore" element={<SeoLandingPage slug="muslim-matrimony-bangalore" />} />
+                <Route path="/muslim-matrimony-chennai" element={<SeoLandingPage slug="muslim-matrimony-chennai" />} />
                 {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
                 <Route path="*" element={<NotFound />} />
               </Routes>

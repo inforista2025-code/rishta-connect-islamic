@@ -84,7 +84,7 @@ export function HeroSection({ onScrollToHowToJoin }: HeroSectionProps) {
               variants={itemVariants}
               className="mt-4 text-base md:text-lg text-muted-foreground max-w-xl mx-auto lg:mx-0"
             >
-              Verified Muslim profiles • Privacy protected • Marriage focused
+              Trusted Muslim Matrimony in India • Halal Islamic Matrimony &amp; Muslim Marriage Bureau • Verified Muslim Rishta Profiles
             </motion.p>
 
             <motion.div

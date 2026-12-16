@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { RegistrationForm } from "@/components/RegistrationForm";
@@ -11,6 +12,14 @@ export default function Register() {
 
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Free Muslim Matrimony Registration | Rishta Matrimony India</title>
+        <meta
+          name="description"
+          content="Complete your free Muslim matrimony registration on Rishta Matrimony. Submit your biodata to connect with verified Muslim brides and grooms across India."
+        />
+        <link rel="canonical" href="https://rishtamatrimony.vercel.app/register" />
+      </Helmet>
       <Navbar />
       
       {/* Islamic Premium Header Section */}

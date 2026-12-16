@@ -1,5 +1,6 @@
 // Rishta Matrimony - Official Contact & Community Support (Updated)
 import { useState } from "react";
+import { Helmet } from "react-helmet-async";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -101,6 +102,14 @@ export default function Contact() {
 
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Contact Us | Rishta Matrimony — Muslim Marriage Bureau India</title>
+        <meta
+          name="description"
+          content="Contact Rishta Matrimony for Muslim matrimony support, profile verification, and halal matchmaking assistance across India."
+        />
+        <link rel="canonical" href="https://rishtamatrimony.vercel.app/contact" />
+      </Helmet>
       <Navbar />
 
       {/* Hero Header */}

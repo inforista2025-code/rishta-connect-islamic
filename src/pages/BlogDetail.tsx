@@ -162,7 +162,7 @@ export default function BlogDetail() {
       <Helmet>
         <title>{blog.seo_meta_title || blog.title} - Rishta Matrimony Blog</title>
         <meta name="description" content={blog.seo_meta_description || blog.excerpt || `Read about ${blog.title} on Rishta Matrimony Blog`} />
-        <link rel="canonical" href={`/blog/${blog.slug}`} />
+        <link rel="canonical" href={`https://rishtamatrimony.vercel.app/blog/${blog.slug}`} />
         <meta property="og:title" content={blog.title} />
         <meta property="og:description" content={blog.excerpt || ''} />
         <meta property="og:image" content={blog.featured_image || defaultImage} />

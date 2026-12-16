@@ -25,6 +25,7 @@ export default function Terms() {
       <Helmet>
         <title>Terms & Conditions - Rishta Matrimony</title>
         <meta name="description" content="Read the terms and conditions for using Rishta Matrimony services." />
+        <link rel="canonical" href="https://rishtamatrimony.vercel.app/terms" />
       </Helmet>
       
       <Navbar />

@@ -11,12 +11,22 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://rishtamatrimony.vercel.app/pricing</loc>
+    <loc>https://rishtamatrimony.vercel.app/muslim-brides</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://rishtamatrimony.vercel.app/muslim-grooms</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://rishtamatrimony.vercel.app/register</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://rishtamatrimony.vercel.app/register</loc>
+    <loc>https://rishtamatrimony.vercel.app/pricing</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -34,6 +44,56 @@
     <loc>https://rishtamatrimony.vercel.app/blog</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rishtamatrimony.vercel.app/muslim-matrimony-delhi</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rishtamatrimony.vercel.app/muslim-matrimony-mumbai</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rishtamatrimony.vercel.app/muslim-matrimony-kolkata</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rishtamatrimony.vercel.app/muslim-matrimony-hyderabad</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rishtamatrimony.vercel.app/muslim-matrimony-lucknow</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rishtamatrimony.vercel.app/muslim-matrimony-patna</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rishtamatrimony.vercel.app/muslim-matrimony-ranchi</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rishtamatrimony.vercel.app/muslim-matrimony-dhanbad</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rishtamatrimony.vercel.app/muslim-matrimony-bangalore</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rishtamatrimony.vercel.app/muslim-matrimony-chennai</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://rishtamatrimony.vercel.app/terms</loc>

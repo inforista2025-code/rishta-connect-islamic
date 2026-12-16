@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { Helmet } from "react-helmet-async";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -187,6 +188,14 @@ export default function Pricing() {
 
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Membership Plans &amp; Pricing | Rishta Matrimony — Muslim Marriage Bureau</title>
+        <meta
+          name="description"
+          content="Transparent Muslim matrimony membership plans in India. Free Muslim matrimony registration with affordable Premium unlock options for verified Muslim rishta."
+        />
+        <link rel="canonical" href="https://rishtamatrimony.vercel.app/pricing" />
+      </Helmet>
       <Navbar />
       
       {/* Islamic Header Section */}

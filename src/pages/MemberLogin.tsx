@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
@@ -159,6 +160,10 @@ export default function MemberLogin() {
 
   return (
     <div className="min-h-screen bg-background">
+      <Helmet>
+        <title>Member Login - Rishta Matrimony</title>
+        <meta name="robots" content="noindex, nofollow" />
+      </Helmet>
       <Navbar />
 
       {/* Islamic Premium Header Section (Matches Register & Profiles Pages) */}

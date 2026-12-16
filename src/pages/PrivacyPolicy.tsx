@@ -25,6 +25,7 @@ export default function PrivacyPolicy() {
       <Helmet>
         <title>Privacy Policy - Rishta Matrimony</title>
         <meta name="description" content="Read the privacy policy for Rishta Matrimony services." />
+        <link rel="canonical" href="https://rishtamatrimony.vercel.app/privacy-policy" />
       </Helmet>
       
       <Navbar />

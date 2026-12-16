@@ -20,7 +20,7 @@ export default async function handler(req: any, res: any) {
 
   if (profileId) {
     try {
-      const resp = await fetch(`${SUPABASE_URL}/rest/v1/profiles_data?id=eq.${profileId}&select=id,name,gender,verification_status,is_live`, {
+      const resp = await fetch(`${SUPABASE_URL}/rest/v1/profiles_data?id=eq.${profileId}&verification_status=eq.verified&is_live=eq.true&select=id,name,gender,verification_status,is_live`, {
         headers: {
           apikey: SUPABASE_KEY,
           Authorization: `Bearer ${SUPABASE_KEY}`,
@@ -29,7 +29,7 @@ export default async function handler(req: any, res: any) {
 
       if (resp.ok) {
         const rows = await resp.json();
-        if (rows && rows.length > 0) {
+        if (rows && rows.length > 0 && rows[0].verification_status === "verified" && rows[0].is_live === true) {
           const p = rows[0];
           const candidateName = (p.name || `Member #${p.id}`).trim();
 

@@ -28,7 +28,7 @@ export default function Blog() {
         <title>Blog - Rishta Matrimony | Islamic Marriage Guidance</title>
         <meta name="description" content="Read our latest articles about Islamic marriage, finding the right life partner, and building a blessed Muslim family. Expert guidance for your matrimony journey." />
         <meta name="keywords" content="Islamic marriage, Muslim matrimony, nikah guidance, halal relationship, Muslim wedding" />
-        <link rel="canonical" href="/blog" />
+        <link rel="canonical" href="https://rishtamatrimony.vercel.app/blog" />
       </Helmet>
 
       <div className="min-h-screen flex flex-col bg-background">

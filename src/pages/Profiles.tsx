@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet-async";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { User, MapPin, GraduationCap, Briefcase, Users, AlertCircle, GripVertical, ShieldCheck, LogIn, LogOut, Pencil, Trash2, Undo2, Plus, Share2, Copy, MessageCircle, Send, X, Eye, Lock, Heart, Sparkles, Search, SlidersHorizontal, UserX, RotateCcw, ArrowRight, UserPlus, ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight } from "lucide-react";
@@ -873,7 +874,7 @@ const Profiles = () => {
       try {
         const { data: dbProfiles, error } = await supabase
           .from('profiles_data')
-          .select('*')
+          .select('id, name, gender, age, dob, location, height, complexion, education, profession, marital_status, caste, maslak, islamic_knowledge, family, preferred_partner, preferred_location, preferred_age, display_order, plan_type, premium_expiry, photo_urls')
           .eq('verification_status', 'verified')
           .eq('is_live', true)
           .order('display_order', { ascending: false });
@@ -936,7 +937,7 @@ const Profiles = () => {
           // Reload profiles
           const { data: dbProfiles } = await supabase
             .from('profiles_data')
-            .select('*')
+            .select('id, name, gender, age, dob, location, height, complexion, education, profession, marital_status, caste, maslak, islamic_knowledge, family, preferred_partner, preferred_location, preferred_age, display_order, plan_type, premium_expiry, photo_urls')
             .eq('verification_status', 'verified')
             .eq('is_live', true)
             .order('display_order', { ascending: false });
@@ -1503,8 +1504,19 @@ const Profiles = () => {
     });
   };
 
+  const hasProfileIdQuery = new URLSearchParams(location.search).has("id");
+
   return (
     <div className="min-h-screen bg-gradient-to-b from-background to-muted/20">
+      <Helmet>
+        <title>Verified Muslim Matrimonial Profiles | Online Muslim Matrimony — Rishta Matrimony</title>
+        <meta
+          name="description"
+          content="Browse verified Muslim matrimonial profiles, Muslim brides in India, and Muslim grooms in India. Authentic Muslim marriage profiles for Halal Islamic matrimony."
+        />
+        <link rel="canonical" href="https://rishtamatrimony.vercel.app/profiles" />
+        {hasProfileIdQuery && <meta name="robots" content="noindex, follow" />}
+      </Helmet>
       <Navbar />
 
       {/* Admin Mode Badge */}
