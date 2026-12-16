@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
+import { Helmet } from 'react-helmet-async';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
 import { supabase } from '@/integrations/supabase/client';
@@ -102,6 +103,14 @@ export default function AboutUs() {
 
   return (
     <div className="min-h-screen flex flex-col bg-background">
+      <Helmet>
+        <title>About Us - Rishta Matrimony</title>
+        <meta
+          name="description"
+          content="Learn about Rishta Matrimony, a 100% Halal Islamic matchmaking community dedicated to modest, privacy-protected, and family-first Muslim marriages."
+        />
+        <link rel="canonical" href="https://rishtamatrimony.vercel.app/about-us" />
+      </Helmet>
       <Navbar />
 
       <main className="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 w-full">
