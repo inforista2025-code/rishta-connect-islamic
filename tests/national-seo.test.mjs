@@ -87,48 +87,41 @@ test("4. Privacy hardening: Profiles.tsx avoids select('*') and api/og-profiles.
   );
 });
 
-test("5. Category & all 10 City SEO landing pages exist, are routed in App.tsx, and listed in sitemap.xml", () => {
-  assert.ok(fs.existsSync(path.resolve("src/data/seoLocations.ts")), "src/data/seoLocations.ts must exist");
-  assert.ok(fs.existsSync(path.resolve("src/pages/SeoLandingPage.tsx")), "src/pages/SeoLandingPage.tsx must exist");
+test("5. Footer, App.tsx, and sitemap.xml have NO city/category landing pages or footer link section", () => {
+  assert.equal(
+    fs.existsSync(path.resolve("src/data/seoLocations.ts")),
+    false,
+    "src/data/seoLocations.ts must be removed"
+  );
+  assert.equal(
+    fs.existsSync(path.resolve("src/pages/SeoLandingPage.tsx")),
+    false,
+    "src/pages/SeoLandingPage.tsx must be removed"
+  );
 
-  const seoData = read("src/data/seoLocations.ts");
-  const expectedCities = [
-    "delhi",
-    "mumbai",
-    "kolkata",
-    "hyderabad",
-    "lucknow",
-    "patna",
-    "ranchi",
-    "dhanbad",
-    "bangalore",
-    "chennai",
-  ];
+  const footer = read("src/components/Footer.tsx");
+  assert.doesNotMatch(
+    footer,
+    /Muslim Matrimony Across India/i,
+    "Footer.tsx must not contain 'Muslim Matrimony Across India' link section"
+  );
+  assert.doesNotMatch(
+    footer,
+    /\/muslim-matrimony-|\/muslim-brides|\/muslim-grooms/,
+    "Footer.tsx must not link to city or category SEO landing pages"
+  );
 
   const appContent = read("src/App.tsx");
+  assert.doesNotMatch(
+    appContent,
+    /SeoLandingPage|\/muslim-matrimony-|\/muslim-brides|\/muslim-grooms/,
+    "App.tsx must not mount city or category SEO landing page routes"
+  );
+
   const sitemap = read("public/sitemap.xml");
-
-  for (const city of expectedCities) {
-    assert.ok(
-      seoData.includes(`muslim-matrimony-${city}`),
-      `seoLocations.ts must define muslim-matrimony-${city}`
-    );
-    assert.ok(
-      appContent.includes(`/muslim-matrimony-${city}`),
-      `App.tsx must route /muslim-matrimony-${city}`
-    );
-    assert.ok(
-      sitemap.includes(`https://rishtamatrimony.vercel.app/muslim-matrimony-${city}`),
-      `sitemap.xml must include /muslim-matrimony-${city}`
-    );
-  }
-
-  for (const cat of ["muslim-brides", "muslim-grooms"]) {
-    assert.ok(seoData.includes(cat), `seoLocations.ts must define ${cat}`);
-    assert.ok(appContent.includes(`/${cat}`), `App.tsx must route /${cat}`);
-    assert.ok(
-      sitemap.includes(`https://rishtamatrimony.vercel.app/${cat}`),
-      `sitemap.xml must include /${cat}`
-    );
-  }
+  assert.doesNotMatch(
+    sitemap,
+    /muslim-matrimony-|muslim-brides|muslim-grooms/,
+    "sitemap.xml must not contain city or category SEO landing page URLs"
+  );
 });

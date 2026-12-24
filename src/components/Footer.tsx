@@ -210,38 +210,6 @@ export function Footer({ minimal = false }: { minimal?: boolean }) {
 
             </div>
 
-            {/* National City & Category SEO Links */}
-            <div className="border-t border-pink-900/30 mt-6 pt-5">
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-pink-200/80 mb-2">
-                Muslim Matrimony Across India
-              </p>
-              <div className="flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-pink-200/70">
-                <Link to="/muslim-brides" className="hover:text-pink-300 transition-colors">Muslim Brides in India</Link>
-                <span>•</span>
-                <Link to="/muslim-grooms" className="hover:text-pink-300 transition-colors">Muslim Grooms in India</Link>
-                <span>•</span>
-                <Link to="/muslim-matrimony-delhi" className="hover:text-pink-300 transition-colors">Delhi</Link>
-                <span>•</span>
-                <Link to="/muslim-matrimony-mumbai" className="hover:text-pink-300 transition-colors">Mumbai</Link>
-                <span>•</span>
-                <Link to="/muslim-matrimony-kolkata" className="hover:text-pink-300 transition-colors">Kolkata</Link>
-                <span>•</span>
-                <Link to="/muslim-matrimony-hyderabad" className="hover:text-pink-300 transition-colors">Hyderabad</Link>
-                <span>•</span>
-                <Link to="/muslim-matrimony-lucknow" className="hover:text-pink-300 transition-colors">Lucknow</Link>
-                <span>•</span>
-                <Link to="/muslim-matrimony-patna" className="hover:text-pink-300 transition-colors">Patna</Link>
-                <span>•</span>
-                <Link to="/muslim-matrimony-ranchi" className="hover:text-pink-300 transition-colors">Ranchi</Link>
-                <span>•</span>
-                <Link to="/muslim-matrimony-dhanbad" className="hover:text-pink-300 transition-colors">Dhanbad</Link>
-                <span>•</span>
-                <Link to="/muslim-matrimony-bangalore" className="hover:text-pink-300 transition-colors">Bangalore</Link>
-                <span>•</span>
-                <Link to="/muslim-matrimony-chennai" className="hover:text-pink-300 transition-colors">Chennai</Link>
-              </div>
-            </div>
-
             {/* Bottom Bar: Trust & Copyright */}
             <div className="border-t border-pink-900/30 mt-6 sm:mt-10 pt-5 sm:pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-pink-200/70">
               <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3 sm:gap-4 text-[11px] sm:text-xs">
